@@ -25,7 +25,7 @@ function About() {
           <div className='about_card'>
             <VscFolderLibrary className='about_icon'/>
             <h5>Projects</h5>
-            <small>5+ Completed Projects</small>
+            <small>4 Completed Projects</small>
           </div>
         </div>
         <div className='about_text'>

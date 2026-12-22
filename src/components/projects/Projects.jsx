@@ -11,8 +11,8 @@ const projects = [
     id: 1,
     title: 'E-Commerce Website',
     image: imgEcommerce,
-    github: 'https://github.com/SanaaAtif/Ecommerce-project',
-    demo: '',
+    github: 'https://github.com/SanaaAtif/e-commerce',
+    demo: 'https://e-commerce-gamma-seven-64.vercel.app/',
   },
   {
     id: 2,
@@ -26,14 +26,14 @@ const projects = [
     title: 'CRUD App',
     image: imgCrud,
     github: 'https://github.com/SanaaAtif/crud-system',
-    demo: '',
+    demo: 'https://sanaaatif.github.io/crud-system/',
   },
   {
     id: 4,
     title: 'Bank Management System',
     image: imgBank,
     github: 'https://github.com/SanaaAtif/Bank-Management-app',
-    demo: '',
+    demo: 'https://sanaaatif.github.io/Bank-Management-app/',
   },
 ]
 
